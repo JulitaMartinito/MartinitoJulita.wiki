@@ -1,1 +1,1 @@
-Electrical connections
+![](https://github.com/JulitaMartinito/MartinitoJulita/blob/master/Circuit.png)
